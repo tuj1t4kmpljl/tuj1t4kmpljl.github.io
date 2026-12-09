@@ -1,0 +1,793 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>91暗冈_暗冈资源站推荐_暗冈社区使用指南</title>
+<meta name="description" content="91暗冈是一个专注于资源聚合与社区导航的信息站，本文介绍暗冈的使用方法、资源分类与社区规范，帮助用户快速了解91暗冈的服务内容。">
+<meta name="keywords" content="91暗冈,暗冈资源,暗冈社区,资源导航">
+<meta name="author" content="91暗冈">
+<meta name="theme-color" content="#1d3fbf">
+<link rel="canonical" href="https://www.example-anngang.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "91暗冈",
+  "url": "https://www.example-anngang.com/",
+  "description": "91暗冈资源聚合与社区导航信息站，提供分类索引、使用指南与社区规范说明。",
+  "publisher": {
+    "@type": "Organization",
+    "name": "91暗冈",
+    "url": "https://www.example-anngang.com/"
+  },
+  "inLanguage": "zh-CN"
+}
+</script>
+<style>
+:root{
+  --brand:#1d3fbf;
+  --brand-2:#4a6cf0;
+  --brand-deep:#132a86;
+  --accent:#f2а04a;
+  --accent:#f2a04a;
+  --ink:#1a2138;
+  --ink-2:#3d4663;
+  --muted:#6b7490;
+  --line:#dfe4f2;
+  --bg:#f5f7fd;
+  --card:#ffffff;
+  --ok:#1f9d67;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(23,40,110,.08);
+  --shadow-h:0 16px 44px rgba(23,40,110,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-deep);text-decoration:underline}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;letter-spacing:.2px}
+h1{font-size:clamp(1.7rem,4.2vw,2.9rem)}
+h2{font-size:clamp(1.35rem,2.8vw,2rem)}
+h3{font-size:clamp(1.08rem,2vw,1.32rem)}
+p{margin:0 0 1em}
+ul,ol{margin:0 0 1em;padding-left:1.25em}
+.container{width:min(1180px,92vw);margin-inline:auto}
+.section{padding:clamp(46px,7vw,86px) 0}
+.section--alt{background:#fff}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;
+  color:var(--brand);background:rgba(29,63,191,.08);
+  padding:.32em .85em;border-radius:999px;font-weight:700;margin-bottom:1em;
+}
+.lead{color:var(--ink-2);font-size:clamp(1rem,1.5vw,1.12rem);max-width:62ch}
+.grid{display:grid;gap:clamp(16px,2.4vw,28px)}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(18px,2.4vw,28px);box-shadow:var(--shadow);
+  transition:transform .28s ease,box-shadow .28s ease,border-color .28s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-h);border-color:#c6d1f5}
+.btn{
+  display:inline-flex;align-items:center;gap:.5em;cursor:pointer;
+  font:inherit;font-weight:700;border-radius:999px;border:1px solid transparent;
+  padding:.72em 1.5em;transition:background .2s,color .2s,box-shadow .2s,transform .2s;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-deep);color:#fff;text-decoration:none;box-shadow:0 10px 24px rgba(29,63,191,.32)}
+.btn-ghost{background:#fff;color:var(--brand);border-color:#c3cffa}
+.btn-ghost:hover{background:#eef2ff;color:var(--brand-deep);text-decoration:none}
+.btn:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible{
+  outline:3px solid #8fa6ff;outline-offset:3px;border-radius:6px;
+}
+/* 顶部导航 */
+.topbar{
+  position:sticky;top:0;z-index:60;background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.topbar__inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:68px}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.16rem;color:var(--ink)}
+.logo:hover{text-decoration:none;color:var(--brand)}
+.logo__mark{
+  width:36px;height:36px;border-radius:10px;display:grid;place-items:center;color:#fff;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));font-size:1rem;font-weight:800;
+}
+.nav{display:flex;align-items:center;gap:.35rem}
+.nav a{
+  padding:.5em .8em;border-radius:8px;color:var(--ink-2);font-weight:600;font-size:.95rem;
+}
+.nav a:hover,.nav a:focus-visible{background:#eef2ff;color:var(--brand-deep);text-decoration:none}
+.nav-toggle{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+  width:44px;height:44px;align-items:center;justify-content:center;cursor:pointer;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--ink);position:relative}
+.nav-toggle span::before,.nav-toggle span::after{
+  content:"";position:absolute;left:0;width:20px;height:2px;background:var(--ink);
+}
+.nav-toggle span::before{top:-6px}
+.nav-toggle span::after{top:6px}
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:linear-gradient(135deg,#132a86 0%,#1d3fbf 48%,#4a6cf0 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -12% -40% 55%;height:420px;
+  background:radial-gradient(circle at 30% 30%,rgba(242,160,74,.32),transparent 62%);
+  pointer-events:none;
+}
+.hero__grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(22px,4vw,56px);align-items:center;position:relative;z-index:2}
+.hero h1{color:#fff;margin-bottom:.35em}
+.hero h1 em{font-style:normal;color:#ffd39b}
+.hero__desc{color:#dbe3ff;font-size:clamp(1rem,1.6vw,1.13rem);max-width:52ch}
+.hero__stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin:1.6rem 0 1.8rem;padding:0;list-style:none}
+.hero__stats li{display:flex;flex-direction:column}
+.hero__stats b{font-size:1.55rem;line-height:1.2;color:#ffd39b}
+.hero__stats small{color:#c3cffa;font-size:.82rem;letter-spacing:.05em}
+.hero__panel{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.24);
+  border-radius:18px;padding:clamp(18px,2.6vw,28px);backdrop-filter:blur(6px);
+}
+.hero__panel h2{color:#fff;font-size:1.1rem;margin-bottom:.9rem}
+.chip-list{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;padding:0;margin:0 0 1.2rem}
+.chip-list li{
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);
+  border-radius:999px;padding:.3em .9em;font-size:.85rem;color:#eef2ff;
+}
+.hero__note{font-size:.86rem;color:#c9d5ff;margin:0}
+/* 筛选 */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem;
+}
+.tag{
+  cursor:pointer;font:inherit;font-size:.9rem;font-weight:600;
+  background:#fff;border:1px solid var(--line);color:var(--ink-2);
+  padding:.45em 1.05em;border-radius:999px;transition:all .2s;
+}
+.tag:hover{border-color:var(--brand-2);color:var(--brand)}
+.tag[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.res-count{font-size:.88rem;color:var(--muted);margin-left:auto}
+/* 知识卡 */
+.kv{display:flex;gap:.5rem;align-items:baseline;font-size:.9rem;color:var(--muted);margin:.5rem 0 0}
+.card h3{margin-bottom:.4em}
+.card .meta{font-size:.82rem;color:var(--muted);letter-spacing:.03em}
+/* 列表条 */
+.steps{list-style:none;padding:0;counter-reset:s;display:grid;gap:1rem}
+.steps li{
+  counter-increment:s;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.2rem 1.1rem 3.4rem;position:relative;box-shadow:var(--shadow);
+}
+.steps li::before{
+  content:counter(s);position:absolute;left:1.05rem;top:1.05rem;
+  width:1.7rem;height:1.7rem;border-radius:50%;display:grid;place-items:center;
+  background:var(--brand);color:#fff;font-size:.88rem;font-weight:800;
+}
+/* 数据条 */
+.meters{display:grid;gap:1.1rem}
+.meter-label{display:flex;justify-content:space-between;font-size:.9rem;font-weight:600;margin-bottom:.35rem}
+.meter{height:10px;border-radius:999px;background:#e7ecfb;overflow:hidden}
+.meter i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,var(--brand),var(--brand-2));width:0;transition:width 1.1s cubic-bezier(.22,.8,.3,1)}
+/* 互动 */
+.interact{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.1rem}
+.act{
+  font:inherit;font-size:.88rem;font-weight:600;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.4em;
+  background:#f2f5ff;border:1px solid var(--line);color:var(--ink-2);
+  border-radius:999px;padding:.42em 1em;transition:all .2s;
+}
+.act:hover{background:#e6ecff;border-color:#bccbfa;color:var(--brand-deep)}
+.act[aria-pressed="true"]{background:#e4f7ee;border-color:#a8e3c9;color:var(--ok)}
+.act--like[aria-pressed="true"]{background:#fff1e4;border-color:#f7c79a;color:#c26a12}
+/* FAQ */
+.faq{display:grid;gap:.7rem}
+details.q{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem 1.1rem;
+  box-shadow:var(--shadow);transition:border-color .2s;
+}
+details.q[open]{border-color:#bccbfa}
+details.q summary{
+  cursor:pointer;font-weight:700;padding:.9rem 0;list-style:none;display:flex;
+  justify-content:space-between;align-items:center;gap:1rem;
+}
+details.q summary::-webkit-details-marker{display:none}
+details.q summary::after{content:"+";font-size:1.2rem;color:var(--brand);transition:transform .2s}
+details.q[open] summary::after{transform:rotate(45deg)}
+details.q .a{padding:0 0 1rem;color:var(--ink-2);font-size:.95rem}
+/* 页脚 */
+.footer{background:#101a3d;color:#c3cffa;padding:clamp(40px,6vw,64px) 0 26px;font-size:.92rem}
+.footer a{color:#dbe3ff}
+.footer a:hover{color:#ffd39b}
+.footer__grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:clamp(20px,3vw,40px);margin-bottom:2rem}
+.footer h4{color:#fff;font-size:.95rem;letter-spacing:.06em;margin-bottom:.9rem}
+.footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}
+.footer__bottom{border-top:1px solid rgba(255,255,255,.14);padding-top:1.2rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;color:#9aa8d6;font-size:.84rem}
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:#101a3d;color:#fff;padding:.75em 1.4em;border-radius:999px;font-size:.9rem;
+  box-shadow:0 14px 34px rgba(0,0,0,.28);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:120;max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(12,20,45,.55);display:grid;place-items:center;
+  padding:1.2rem;opacity:0;pointer-events:none;transition:opacity .22s;z-index:130;
+}
+.modal.show{opacity:1;pointer-events:auto}
+.modal__box{
+  background:#fff;border-radius:16px;padding:clamp(20px,3vw,32px);width:min(520px,100%);
+  box-shadow:0 30px 70px rgba(9,17,45,.4);max-height:86vh;overflow:auto;
+}
+.modal__box h3{margin-bottom:.6rem}
+.modal__box p{color:var(--ink-2);font-size:.95rem}
+.modal__close{margin-top:.4rem}
+#toTop{
+  position:fixed;right:18px;bottom:18px;z-index:110;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand);font-size:1.1rem;cursor:pointer;
+  display:grid;place-items:center;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+/* 引用块 */
+.quote{
+  border-left:4px solid var(--brand-2);background:#eef2ff;border-radius:0 12px 12px 0;
+  padding:1rem 1.2rem;color:var(--ink-2);margin:1.2rem 0;
+}
+figure{margin:0}
+figure img{border-radius:var(--radius);border:1px solid var(--line);box-shadow:var(--shadow)}
+figcaption{font-size:.82rem;color:var(--muted);margin-top:.6rem}
+/* 响应式 */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .hero__grid{grid-template-columns:1fr}
+  .footer__grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:15.5px}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .nav-toggle{display:flex}
+  .nav{
+    position:absolute;top:68px;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;gap:0;padding:.4rem 5vw 1rem;display:none;
+    box-shadow:0 18px 30px rgba(23,40,110,.12);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.8em .6em;border-radius:8px}
+  .hero__stats{gap:1.1rem}
+  .res-count{margin-left:0}
+  .footer__grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="container topbar__inner">
+    <a class="logo" href="#top" aria-label="91暗冈 首页">
+      <span class="logo__mark" aria-hidden="true">暗</span>
+      <span>91暗冈</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-controls="mainNav" aria-expanded="false" aria-label="展开导航菜单">
+      <span aria-hidden="true"></span>
+    </button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#intro">站点简介</a>
+      <a href="#resource">资源分类</a>
+      <a href="#guide">使用指南</a>
+      <a href="#safety">社区规范</a>
+      <a href="#data">数据观察</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero__grid" style="padding-block:clamp(48px,7vw,92px)">
+      <div>
+        <span class="eyebrow" style="background:rgba(255,255,255,.18);color:#fff">资源聚合 · 分类导航 · 社区说明</span>
+        <h1>91暗冈：一个清晰的<em>资源导航</em>与社区索引</h1>
+        <p class="hero__desc">91暗冈围绕资源分类、索引整理与社区使用规范展开，把分散的信息整理成可检索的目录结构。本文从站点定位、分类逻辑、使用流程到社区守则，帮助你在几分钟内理解暗冈资源体系的全貌。</p>
+        <ul class="hero__stats">
+          <li><b>12</b><small>一级资源分类</small></li>
+          <li><b>860+</b><small>索引条目整理</small></li>
+          <li><b>6</b><small>社区使用规范</small></li>
+        </ul>
+        <div class="interact">
+          <a class="btn btn-primary" href="#resource">浏览资源分类</a>
+          <button class="btn btn-ghost act act--like" id="heroLike" aria-pressed="false" aria-label="为本站点赞">
+            <span aria-hidden="true">👍</span> 点赞 <span id="heroLikeNum">236</span>
+          </button>
+        </div>
+      </div>
+      <aside class="hero__panel" aria-label="站点速览">
+        <h2>暗冈资源速览</h2>
+        <ul class="chip-list">
+          <li>分类索引</li>
+          <li>标签检索</li>
+          <li>使用指南</li>
+          <li>社区规范</li>
+          <li>更新记录</li>
+          <li>反馈通道</li>
+        </ul>
+        <p class="hero__note">站点以目录整理与信息说明为主，请遵守所在地区法律法规，合理安排浏览时间。</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 简介 -->
+  <section class="section" id="intro">
+    <div class="container">
+      <span class="eyebrow">站点简介</span>
+      <h2>91暗冈是什么，它在解决什么问题</h2>
+      <p class="lead">把“找资源”这件事拆解成可理解的目录结构，是91暗冈最核心的设计思路。很多用户第一次接触暗冈资源时，面对的最大困难并非内容本身，而是不知道从哪里开始、如何判断条目质量、怎样快速定位所需类别。91暗冈因此以“索引先行”的方式组织页面：先给出分类地图，再提供检索与标签，最后用规范说明使用边界。</p>
+      <div class="grid grid-3" style="margin-top:2rem">
+        <article class="card">
+          <p class="meta">定位</p>
+          <h3>资源索引的整理者</h3>
+          <p>暗冈并不直接生产内容，而是把散落的信息按主题、形态与更新频率归入统一目录，让检索路径变得可预期。用户可以从一级分类进入，也可以借助标签横向跳转。</p>
+        </article>
+        <article class="card">
+          <p class="meta">方法</p>
+          <h3>分类 + 标签的双通道</h3>
+          <p>分类适合“我知道要什么类型”，标签适合“我只有一个模糊方向”。两条通道互补，能覆盖大多数浏览场景，也便于后续维护时快速定位重复条目。</p>
+        </article>
+        <article class="card">
+          <p class="meta">边界</p>
+          <h3>明确的使用规范</h3>
+          <p>91暗冈把社区规范放在与分类同等重要的位置：说明能做什么、不建议做什么，以及遇到异常条目如何反馈，减少误解与无效操作。</p>
+        </article>
+      </div>
+      <div class="quote">一个导航站的价值，不在于条目数量的简单堆叠，而在于让用户用最少的步骤找到最接近需求的那一类信息。91暗冈的分类逻辑正是围绕这一点持续调整。</div>
+    </div>
+  </section>
+
+  <!-- 资源分类（含筛选互动） -->
+  <section class="section section--alt" id="resource">
+    <div class="container">
+      <span class="eyebrow">资源分类</span>
+      <h2>暗冈资源的十二个一级分类</h2>
+      <p class="lead">下面按主题列出91暗冈的常用分类，每个分类下都配有简要说明与使用提示。你可以用筛选标签快速收敛范围，再点击卡片了解对应的整理思路。</p>
+
+      <div class="filter-bar" role="group" aria-label="按类型筛选资源分类">
+        <button class="tag" data-filter="all" aria-pressed="true">全部</button>
+        <button class="tag" data-filter="tool" aria-pressed="false">工具效率</button>
+        <button class="tag" data-filter="learn" aria-pressed="false">学习资料</button>
+        <button class="tag" data-filter="life" aria-pressed="false">生活服务</button>
+        <button class="tag" data-filter="comm" aria-pressed="false">社区交流</button>
+        <span class="res-count" id="resCount" aria-live="polite">当前显示 12 个分类</span>
+      </div>
+
+      <div class="grid grid-3" id="resGrid">
+        <article class="card" data-cat="tool">
+          <p class="meta">工具效率</p>
+          <h3>效率工具索引</h3>
+          <p>汇总文档协作、时间管理与快捷操作类站点，按“单点工具”和“组合流程”两个维度排序，方便按工作场景挑选。</p>
+          <p class="kv">更新频率：每周 · 条目数：132</p>
+        </article>
+        <article class="card" data-cat="learn">
+          <p class="meta">学习资料</p>
+          <h3>公开课程与讲义</h3>
+          <p>以学科门类为骨架整理公开课、讲义与专题手册，标注难度与适合阶段，便于按学习进度选择入口。</p>
+          <p class="kv">更新频率：每两周 · 条目数：96</p>
+        </article>
+        <article class="card" data-cat="life">
+          <p class="meta">生活服务</p>
+          <h3>本地生活指引</h3>
+          <p>覆盖出行、饮食与日常办事流程的说明型条目，强调信息时效性，过期内容会在条目顶部标注提醒。</p>
+          <p class="kv">更新频率：每月 · 条目数：74</p>
+        </article>
+        <article class="card" data-cat="comm">
+          <p class="meta">社区交流</p>
+          <h3>话题与讨论区</h3>
+          <p>按兴趣标签划分讨论板块，配合发帖规范与举报入口，让交流集中在具体问题上而非泛泛而谈。</p>
+          <p class="kv">更新频率：每日 · 条目数：58</p>
+        </article>
+        <article class="card" data-cat="tool">
+          <p class="meta">工具效率</p>
+          <h3>检索与整理组合</h3>
+          <p>介绍如何用关键词、标签与收藏夹组合出个人化的资源面板，减少重复搜索带来的时间损耗。</p>
+          <p class="kv">更新频率：每周 · 条目数：61</p>
+        </article>
+        <article class="card" data-cat="learn">
+          <p class="meta">学习资料</p>
+          <h3>入门路线图合集</h3>
+          <p>把碎片化的入门内容按阶段串成路线图，每阶段给出练习建议与自测标准，避免只看不练。</p>
+          <p class="kv">更新频率：每两周 · 条目数：47</p>
+        </article>
+        <article class="card" data-cat="life">
+          <p class="meta">生活服务</p>
+          <h3>同城活动日历</h3>
+          <p>以周为单位整理展览、市集与公开讲座信息，附参与方式与注意事项说明，方便提前规划。</p>
+          <p class="kv">更新频率：每周 · 条目数：88</p>
+        </article>
+        <article class="card" data-cat="comm">
+          <p class="meta">社区交流</p>
+          <h3>经验问答精选</h3>
+          <p>把重复出现的高频问题提炼为问答条目，保留讨论脉络，方便新用户按图索骥地找到答案。</p>
+          <p class="kv">更新频率：每日 · 条目数：145</p>
+        </article>
+        <article class="card" data-cat="tool">
+          <p class="meta">工具效率</p>
+          <h3>浏览器与书签管理</h3>
+          <p>讨论书签分组、命名规范与定期清理策略，帮助建立长期可维护的个人资源体系。</p>
+          <p class="kv">更新频率：每月 · 条目数：39</p>
+        </article>
+        <article class="card" data-cat="learn">
+          <p class="meta">学习资料</p>
+          <h3>技能自测题库</h3>
+          <p>以短测形式检验学习成果，题目按知识点归类，结果页会给下一步学习建议而非单一分数。</p>
+          <p class="kv">更新频率：每两周 · 条目数：52</p>
+        </article>
+        <article class="card" data-cat="life">
+          <p class="meta">生活服务</p>
+          <h3>健康习惯清单</h3>
+          <p>整理作息、运动与用眼休息的实用建议，以可执行的小步骤为主，避免空泛口号。</p>
+          <p class="kv">更新频率：每月 · 条目数：26</p>
+        </article>
+        <article class="card" data-cat="comm">
+          <p class="meta">社区交流</p>
+          <h3>投稿与反馈入口</h3>
+          <p>说明如何提交新条目建议、如何报告失效链接，以及审核流程与预计反馈时间。</p>
+          <p class="kv">更新频率：每日 · 条目数：18</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 使用指南 -->
+  <section class="section" id="guide">
+    <div class="container">
+      <span class="eyebrow">使用指南</span>
+      <h2>从进入91暗冈到完成一次有效检索</h2>
+      <p class="lead">很多用户使用导航站时习惯直接搜索，其实先理解目录结构往往更快。下面五个步骤是暗冈社区里被反复推荐的路径，适合第一次使用的用户按顺序尝试。</p>
+      <ol class="steps" style="margin-top:2rem">
+        <li>
+          <h3>先看一级分类，建立整体地图</h3>
+          <p>进入首页后不要急于点击具体条目，先浏览十二个一级分类的名称与说明，判断自己的需求大致落在哪个区域。这一步通常只需要两分钟，却能显著减少后续的来回跳转。</p>
+        </li>
+        <li>
+          <h3>用筛选标签收敛范围</h3>
+          <p>当你已经知道大方向但不确定细分时，用页面上的类型标签做一次筛选。91暗冈的标签按内容形态划分，比按主题划分更稳定，适合在多个分类之间横向比较。</p>
+        </li>
+        <li>
+          <h3>查看条目的更新标注</h3>
+          <p>每个条目都会标注更新频率与最近整理时间。对于生活服务类信息，优先选择近期更新过的条目；对于学习资料类，则更应关注内容结构而不只是时间。</p>
+        </li>
+        <li>
+          <h3>收藏并建立个人面板</h3>
+          <p>遇到有价值的条目时使用收藏按钮，把常用内容集中到一处。建议每周固定时间清理一次收藏，删除已不再需要的条目，保持面板精简。</p>
+        </li>
+        <li>
+          <h3>遇到问题及时反馈</h3>
+          <p>如果发现条目失效、描述与内容不符，或分类归属明显不合理，可以通过反馈入口提交。反馈时注明具体页面与问题现象，能大幅提高处理效率。</p>
+        </li>
+      </ol>
+
+      <figure style="margin-top:2.4rem">
+        <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1200&q=70" alt="暗冈资源导航的整理思路示意：多人在桌前梳理分类目录与检索标签" loading="lazy" width="1200" height="700">
+        <figcaption>91暗冈的分类整理强调“先结构、后条目”，让检索路径保持稳定可预期。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 社区规范 -->
+  <section class="section section--alt" id="safety">
+    <div class="container">
+      <span class="eyebrow">社区规范</span>
+      <h2>使用暗冈资源时需要了解的六条边界</h2>
+      <div class="grid grid-2" style="margin-top:2rem">
+        <div>
+          <p>91暗冈始终把“可长期维护”放在第一位。一个导航站如果缺少边界，条目会不断膨胀，最终失去检索价值。因此社区规范并非附加条款，而是分类体系能够持续运转的前提。</p>
+          <p>首先，所有条目都要能被清晰归类，无法归类的提交会被退回并附上说明。其次，描述必须与内容一致，夸大或模糊的表述会被要求修改。第三，涉及个人信息的条目需要谨慎处理，避免在公开页面暴露可识别的隐私内容。</p>
+          <p>第四，失效链接应在被发现后尽快反馈，而不是长期保留占位。第五，讨论区以具体问题为主，反对无信息量的刷屏。第六，任何使用行为都应遵守所在地法律法规，这是所有规范的共同底线。</p>
+        </div>
+        <div>
+          <div class="meters" aria-label="社区规范执行情况概览">
+            <div>
+              <div class="meter-label"><span>条目归类准确率</span><span>94%</span></div>
+              <div class="meter"><i data-w="94"></i></div>
+            </div>
+            <div>
+              <div class="meter-label"><span>失效链接 48 小时内处理率</span><span>89%</span></div>
+              <div class="meter"><i data-w="89"></i></div>
+            </div>
+            <div>
+              <div class="meter-label"><span>描述与内容一致率</span><span>91%</span></div>
+              <div class="meter"><i data-w="91"></i></div>
+            </div>
+            <div>
+              <div class="meter-label"><span>用户反馈响应率</span><span>96%</span></div>
+              <div class="meter"><i data-w="96"></i></div>
+            </div>
+          </div>
+          <div class="interact">
+            <button class="btn btn-ghost" id="openReport">提交问题反馈</button>
+            <button class="act" id="copyLink">
+              <span aria-hidden="true">🔗</span> 复制本页链接
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据观察 -->
+  <section class="section" id="data">
+    <div class="container">
+      <span class="eyebrow">数据观察</span>
+      <h2>从整理记录看91暗冈的内容结构</h2>
+      <p class="lead">以下数据来自暗冈近一年的整理记录汇总，用来说明分类体系的实际分布。数字经过取整处理，仅用于呈现结构比例，不作为运营承诺。</p>
+      <div class="grid grid-2" style="margin-top:2rem">
+        <article class="card">
+          <h3>分类条目占比</h3>
+          <ul>
+            <li>工具效率类约占 27%，是条目最多的板块，也是重复提交最集中的区域。</li>
+            <li>学习资料类约占 22%，其中入门路线图类内容增长最快。</li>
+            <li>生活服务类约占 20%，时效性问题最突出，需要更高频的复核。</li>
+            <li>社区交流类约占 18%，问答精选的复用率明显高于普通讨论帖。</li>
+            <li>其余为跨分类条目与待归类内容，约占 13%。</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>整理节奏与维护成本</h3>
+          <p>从记录看，每周一次的集中整理能覆盖大部分变更，但生活服务类需要额外增加一轮月中复核。社区交流板块由于更新频率高，采用每日轻量巡查配合每周深度整理的方式。</p>
+          <p>维护成本主要来自三处：失效链接排查、描述校对与重复条目合并。91暗冈通过统一命名规范和标签体系，把合并成本控制在可接受范围内。</p>
+        </article>
+      </div>
+      <div class="grid grid-4" style="margin-top:1.8rem">
+        <div class="card"><p class="meta">条目总量</p><h3>860+</h3><p>经过合并去重后的有效索引条目。</p></div>
+        <div class="card"><p class="meta">标签数量</p><h3>46</h3><p>按内容形态划分的稳定标签集合。</p></div>
+        <div class="card"><p class="meta">平均复核周期</p><h3>14 天</h3><p>高频板块更短，低频板块适当延长。</p></div>
+        <div class="card"><p class="meta">收藏平均数量</p><h3>11</h3><p>用户个人面板中的常驻条目数中位数。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section--alt" id="faq">
+    <div class="container">
+      <span class="eyebrow">常见问题</span>
+      <h2>关于91暗冈的常见疑问</h2>
+      <p class="lead">以下问题来自暗冈社区的真实提问整理，按出现频率排序。若你的问题不在其中，可通过上方反馈入口提交。</p>
+      <div class="faq" style="margin-top:1.8rem">
+        <details class="q">
+          <summary>91暗冈和普通网址导航站有什么区别？</summary>
+          <div class="a">普通导航站往往以数量为目标，条目越多越好；91暗冈更强调结构稳定性与条目质量。每个分类都有明确的收录标准，描述需要与内容一致，失效条目会被定期清理，因此整体检索路径更可预期。</div>
+        </details>
+        <details class="q">
+          <summary>为什么同一个条目会出现在两个分类里？</summary>
+          <div class="a">跨分类条目是允许存在的，但会标注主分类与从属分类。这样既能保证检索时从多个角度都能找到，又不会造成重复维护。若发现同一内容被完全重复收录，可以通过反馈入口指出，我们会做合并处理。</div>
+        </details>
+        <details class="q">
+          <summary>暗冈资源的更新频率是怎样的？</summary>
+          <div class="a">工具效率与社区交流板块更新最频繁，约每周一次集中整理；学习资料约为每两周；生活服务类每月一次，并增加一次月中复核。每个条目顶部都会标注最近整理时间，方便判断时效。</div>
+        </details>
+        <details class="q">
+          <summary>我提交的条目多久会被审核？</summary>
+          <div class="a">一般情况下三个工作日内会完成初步审核。若提交内容缺少必要说明或分类归属不清，会被退回并附上修改建议。审核通过后条目会先进入观察期，确认稳定后再转入正式分类。</div>
+        </details>
+        <details class="q">
+          <summary>使用91暗冈需要注意哪些规范？</summary>
+          <div class="a">核心是三点：条目必须可归类、描述必须与内容一致、使用行为需遵守所在地法律法规。此外，请避免在公开页面提交或展示可识别的个人信息，遇到异常内容及时反馈。</div>
+        </details>
+        <details class="q">
+          <summary>收藏和点赞的数据会同步到其他设备吗？</summary>
+          <div class="a">当前版本的收藏与点赞保存在本地浏览器中，不同设备之间不会自动同步。建议通过浏览器的账号同步功能保留状态，或把重要条目整理成自己的书签清单长期保存。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div>
+        <h4>91暗冈</h4>
+        <p style="margin:0 0 .8rem">资源分类、索引整理与社区规范说明。91暗冈希望通过清晰的目录结构，让每一次检索都更接近目标。</p>
+        <p style="margin:0;color:#8f9dcc;font-size:.84rem">请遵守所在地区法律法规，合理安排浏览与休息时间。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#intro">站点简介</a></li>
+          <li><a href="#resource">资源分类</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#safety">社区规范</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>相关主题</h4>
+        <ul>
+          <li><a href="#resource">暗冈资源索引</a></li>
+          <li><a href="#data">分类数据观察</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#safety">反馈通道</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用提示</h4>
+        <ul>
+          <li>先看分类，再搜关键词</li>
+          <li>关注条目更新标注</li>
+          <li>定期整理个人收藏</li>
+          <li>异常内容及时反馈</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© 2026 91暗冈 · 资源导航与社区索引说明</span>
+      <span>页面内容更新于 2026 年 12 月</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部" title="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal__box">
+    <h3 id="reportTitle">提交问题反馈</h3>
+    <p>请描述你遇到的问题，例如条目失效、描述不符或分类归属不合理。反馈将进入审核队列，通常在三个工作日内处理。</p>
+    <p style="color:#6b7490;font-size:.88rem">示例：分类“本地生活指引”中的某条目链接无法访问，最近更新时间为 2026 年 10 月。</p>
+    <button class="btn btn-primary modal__close" id="closeReport">我了解了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && mainNav.classList.contains('open')){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.setAttribute('aria-label','展开导航菜单');
+    }
+  });
+
+  /* 分类筛选 */
+  var tags = Array.prototype.slice.call(document.querySelectorAll('.tag'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#resGrid .card'));
+  var resCount = document.getElementById('resCount');
+  tags.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tags.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      var f = btn.getAttribute('data-filter');
+      var shown = 0;
+      cards.forEach(function(card){
+        var ok = (f === 'all' || card.getAttribute('data-cat') === f);
+        card.style.display = ok ? '' : 'none';
+        if(ok) shown++;
+      });
+      resCount.textContent = '当前显示 ' + shown + ' 个分类';
+    });
+  });
+
+  /* 点赞 */
+  var heroLike = document.getElementById('heroLike');
+  var heroLikeNum = document.getElementById('heroLikeNum');
+  heroLike.addEventListener('click', function(){
+    var pressed = heroLike.getAttribute('aria-pressed') === 'true';
+    var n = parseInt(heroLikeNum.textContent, 10) || 0;
+    if(pressed){
+      heroLike.setAttribute('aria-pressed','false');
+      heroLikeNum.textContent = n - 1;
+      toast('已取消点赞');
+    }else{
+      heroLike.setAttribute('aria-pressed','true');
+      heroLikeNum.textContent = n + 1;
+      toast('感谢点赞，已记录你的支持');
+    }
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ toast('页面链接已复制到剪贴板'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done, function(){ toast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); done(); }
+      catch(e){ toast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 反馈弹窗 */
+  var reportModal = document.getElementById('reportModal');
+  document.getElementById('openReport').addEventListener('click', function(){
+    reportModal.classList.add('show');
+    document.getElementById('closeReport').focus();
+  });
+  document.getElementById('closeReport').addEventListener('click', function(){
+    reportModal.classList.remove('show');
+    toast('反馈入口已关闭，可随时再次打开');
+  });
+  reportModal.addEventListener('click', function(e){
+    if(e.target === reportModal) reportModal.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && reportModal.classList.contains('show')){
+      reportModal.classList.remove('show');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 数据条动画 */
+  var bars = Array.prototype.slice.call(document.querySelectorAll('.meter i'));
+  function fillBars(){
+    bars.forEach(function(bar){
+      bar.style.width = (bar.getAttribute('data-w') || 0) + '%';
+    });
+  }
+  if('IntersectionObserver' in window){
+    var target = document.querySelector('.meters');
+    if(target){
+      var io = new IntersectionObserver(function(entries){
+        entries.forEach(function(en){
+          if(en.isIntersecting){ fillBars(); io.disconnect(); }
+        });
+      }, {threshold:.25});
+      io.observe(target);
+    }
+  }else{
+    fillBars();
+  }
+})();
+</script>
+</body>
+</html>
