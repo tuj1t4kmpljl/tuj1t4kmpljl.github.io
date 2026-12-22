@@ -1,0 +1,817 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>52今日吃瓜大瓜fun_今日热门八卦爆料_吃瓜FUN热点追踪</title>
+<meta name="description" content="52今日吃瓜大瓜fun是专注娱乐八卦与网络热点的吃瓜站点，每日整理头条大瓜、明星动态、影视话题与热榜回顾，陪你轻松看懂今日吃瓜大瓜fun。">
+<meta name="keywords" content="52今日吃瓜大瓜fun,今日吃瓜,娱乐八卦,热门爆料,吃瓜FUN,明星动态">
+<meta name="author" content="52今日吃瓜大瓜fun">
+<meta property="og:title" content="52今日吃瓜大瓜fun_今日热门八卦爆料_吃瓜FUN热点追踪">
+<meta property="og:description" content="每日整理娱乐大瓜、明星动态、影视话题与社交热榜，聚焦52今日吃瓜大瓜fun，轻松掌握今日吃瓜大瓜fun。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.daguafun.example/">
+<style>
+:root{
+  --brand:#e23f6b;
+  --brand-dark:#b5244f;
+  --brand-soft:#ffe6ee;
+  --accent:#2f6fed;
+  --accent-soft:#e6eeff;
+  --ink:#1f2430;
+  --ink-2:#4a5263;
+  --muted:#6b7488;
+  --line:#e6e9f2;
+  --bg:#fbfcff;
+  --card:#ffffff;
+  --shadow:0 12px 32px rgba(31,36,48,.08);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+.container{width:min(1120px,92vw);margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  min-height:68px;
+}
+.logo{
+  font-weight:800;font-size:1.05rem;letter-spacing:.2px;
+  color:var(--brand);display:flex;align-items:center;gap:.5rem;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),#ff8aa8);
+  color:#fff;display:grid;place-items:center;font-size:.9rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(226,63,107,.28);
+}
+.nav-toggle{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+  width:44px;height:44px;align-items:center;justify-content:center;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--ink);position:relative}
+.nav-toggle span::before,.nav-toggle span::after{
+  content:"";position:absolute;left:0;width:20px;height:2px;background:var(--ink);
+}
+.nav-toggle span::before{top:-6px}
+.nav-toggle span::after{top:6px}
+.main-nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0}
+.main-nav a{
+  display:block;padding:.55rem .8rem;border-radius:10px;color:var(--ink-2);
+  font-weight:600;font-size:.95rem;transition:.2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);outline:none}
+.main-nav a:active{transform:translateY(1px)}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.62rem 1.1rem;border-radius:999px;border:1px solid transparent;
+  font-weight:700;font-size:.95rem;transition:.2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(226,63,107,.25)}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-dark);outline:none}
+.btn-ghost{background:#fff;color:var(--ink-2);border-color:var(--line)}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--brand);color:var(--brand-dark);outline:none}
+
+/* hero */
+.hero{
+  padding:3.2rem 0 2.4rem;
+  background:
+    radial-gradient(60% 80% at 85% 0%, #ffe9f0 0%, transparent 60%),
+    radial-gradient(50% 70% at 0% 100%, #e7efff 0%, transparent 60%),
+    var(--bg);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:#fff;border:1px solid var(--brand-soft);color:var(--brand-dark);
+  padding:.32rem .75rem;border-radius:999px;font-size:.82rem;font-weight:700;
+}
+.eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--brand);display:inline-block}
+h1{font-size:clamp(1.7rem,3.6vw,2.6rem);line-height:1.28;margin:.9rem 0 .8rem;letter-spacing:-.5px}
+h1 em{font-style:normal;color:var(--brand)}
+.hero p{color:var(--muted);margin:0 0 1.2rem;font-size:1.02rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.4rem}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap}
+.stat b{display:block;font-size:1.45rem;color:var(--ink);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--muted)}
+.hero-card{
+  background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);
+  overflow:hidden;border:1px solid var(--line);
+}
+.hero-card img{aspect-ratio:16/11;object-fit:cover;width:100%}
+.hero-card-body{padding:1rem 1.1rem}
+.hero-card-body small{color:var(--brand-dark);font-weight:700;font-size:.8rem;letter-spacing:.5px}
+.hero-card-body h2{font-size:1.05rem;margin:.35rem 0 .3rem}
+.hero-card-body p{font-size:.9rem;color:var(--muted);margin:0}
+
+/* sections */
+section{padding:2.6rem 0}
+.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;margin-bottom:1.3rem;flex-wrap:wrap}
+.section-head h2{font-size:clamp(1.25rem,2.4vw,1.65rem);margin:0}
+.section-head p{color:var(--muted);margin:.3rem 0 0;font-size:.95rem;max-width:62ch}
+.tag-cloud{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.38rem .8rem;border-radius:999px;font-size:.86rem;font-weight:600;transition:.2s;
+}
+.tag:hover,.tag:focus-visible{border-color:var(--brand);color:var(--brand-dark);outline:none}
+.tag[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* search */
+.search-bar{
+  display:flex;gap:.6rem;align-items:center;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.4rem .45rem .4rem 1rem;margin-bottom:1.2rem;max-width:560px;
+}
+.search-bar input{
+  flex:1;border:0;outline:0;font:inherit;font-size:.95rem;background:transparent;min-width:0;
+}
+.search-bar input::placeholder{color:#9aa3b5}
+.search-bar button{border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.5rem 1rem;font-weight:700}
+.search-bar button:hover{background:var(--brand-dark)}
+.search-hint{font-size:.85rem;color:var(--muted);margin:-.6rem 0 1rem}
+
+/* news grid */
+.news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.news-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.news-card:hover,.news-card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#ffd3e1}
+.news-card img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.news-body{padding:1rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.news-meta{display:flex;align-items:center;justify-content:space-between;font-size:.8rem;color:var(--muted)}
+.pill{background:var(--accent-soft);color:#274a9e;border-radius:999px;padding:.15rem .6rem;font-weight:700;font-size:.76rem}
+.news-body h3{font-size:1.02rem;margin:0;line-height:1.5}
+.news-body p{margin:0;font-size:.9rem;color:var(--muted)}
+.news-foot{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;padding-top:.5rem;border-top:1px dashed var(--line)}
+.actions{display:flex;gap:.4rem;align-items:center}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.3rem .65rem;font-size:.82rem;color:var(--ink-2);display:inline-flex;gap:.3rem;align-items:center;transition:.2s;
+}
+.icon-btn:hover,.icon-btn:focus-visible{border-color:var(--brand);color:var(--brand-dark);outline:none}
+.icon-btn.liked{background:var(--brand-soft);border-color:#ffc2d4;color:var(--brand-dark);font-weight:700}
+.icon-btn.saved{background:var(--accent-soft);border-color:#c6d8ff;color:#274a9e;font-weight:700}
+.empty{grid-column:1/-1;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);padding:2rem;text-align:center;color:var(--muted)}
+
+/* topics grid */
+.topics{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.topic-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem;
+  transition:.2s;
+}
+.topic-card:hover{border-color:#ffd3e1;box-shadow:0 10px 24px rgba(31,36,48,.07)}
+.topic-card b{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:9px;background:var(--brand-soft);color:var(--brand-dark);font-size:.9rem}
+.topic-card h3{font-size:1rem;margin:.6rem 0 .3rem}
+.topic-card p{font-size:.88rem;color:var(--muted);margin:0}
+
+/* feature / timeline */
+.feature-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:1.6rem;align-items:start}
+.feature-img{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:#fff}
+.feature-img img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.timeline{list-style:none;margin:0;padding:0 0 0 1.1rem;border-left:2px solid var(--brand-soft)}
+.timeline li{position:relative;padding:0 0 1.2rem .4rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.5rem;top:.5rem;width:10px;height:10px;border-radius:50%;
+  background:var(--brand);box-shadow:0 0 0 4px #fff;
+}
+.timeline h3{font-size:1rem;margin:0 0 .2rem}
+.timeline span{font-size:.8rem;color:var(--brand-dark);font-weight:700}
+.timeline p{margin:.25rem 0 0;font-size:.9rem;color:var(--muted)}
+
+/* faq */
+.faq-list{display:grid;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:1rem 1.1rem;
+  font-weight:700;font-size:.98rem;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;
+}
+.faq-q:hover,.faq-q:focus-visible{background:#fff7fa;outline:none}
+.faq-q .chev{color:var(--brand);transition:transform .2s}
+.faq-q[aria-expanded="true"] .chev{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;color:var(--muted);font-size:.93rem}
+.faq-a > div{padding:0 1.1rem 1rem}
+
+/* subscribe band */
+.band{
+  background:linear-gradient(120deg,#2b3147,#3c2b3d 55%,#4a2233);
+  color:#fff;border-radius:22px;padding:2.2rem;display:grid;grid-template-columns:1.2fr .8fr;gap:1.4rem;align-items:center;
+}
+.band h2{margin:.2rem 0 .5rem;font-size:clamp(1.2rem,2.4vw,1.6rem)}
+.band p{color:#e3d9e0;margin:0;font-size:.95rem}
+.band-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.band-form input{
+  flex:1;min-width:180px;border:0;border-radius:999px;padding:.75rem 1rem;font:inherit;font-size:.95rem;
+}
+.band-form button{border:0;border-radius:999px;padding:.75rem 1.2rem;background:#ff8aa8;color:#3a1020;font-weight:800}
+.band-form button:hover{background:#ffa7bd}
+
+/* footer */
+.site-footer{background:#1d2230;color:#c9d0e0;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.site-footer p{font-size:.9rem;color:#a8b1c6;margin:.2rem 0}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+.site-footer a{font-size:.9rem;color:#c9d0e0}
+.site-footer a:hover{color:#ff8aa8}
+.footer-bottom{
+  border-top:1px solid #2f374a;margin-top:1.6rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8d97ae;
+}
+
+/* float */
+.to-top{
+  position:fixed;right:1rem;bottom:1rem;z-index:60;
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);
+  background:#fff;box-shadow:var(--shadow);color:var(--brand-dark);font-weight:800;
+  opacity:0;pointer-events:none;transition:.25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.toast{
+  position:fixed;left:50%;bottom:1.4rem;transform:translate(-50%,20px);
+  background:#1d2230;color:#fff;padding:.7rem 1.1rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.25s;z-index:70;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* responsive */
+@media (max-width:1024px){
+  .news-grid{grid-template-columns:repeat(2,1fr)}
+  .topics{grid-template-columns:repeat(2,1fr)}
+  .hero-grid,.feature-grid,.band{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex}
+  .main-nav{
+    position:absolute;left:0;right:0;top:68px;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 4vw 1rem;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.2rem}
+  .main-nav a{padding:.75rem .8rem}
+  .header-cta{display:none}
+  .hero{padding:2rem 0 1.6rem}
+  .news-grid{grid-template-columns:1fr}
+  section{padding:2rem 0}
+  .footer-grid{grid-template-columns:1fr}
+  .band{padding:1.5rem}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"52今日吃瓜大瓜fun",
+  "alternateName":"吃瓜FUN",
+  "url":"https://www.daguafun.example/",
+  "description":"52今日吃瓜大瓜fun专注娱乐八卦与网络热点，每日整理头条大瓜、明星动态、影视话题与热榜回顾。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"52今日吃瓜大瓜fun"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.daguafun.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="52今日吃瓜大瓜fun 首页">
+      <span class="logo-mark">瓜</span>
+      <span>52今日吃瓜大瓜fun</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+      <span></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#hot">今日大瓜</a></li>
+        <li><a href="#topics">热点话题</a></li>
+        <li><a href="#timeline">瓜田时间线</a></li>
+        <li><a href="#explain">吃瓜指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-primary header-cta" href="#feed">订阅吃瓜</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow"><i></i>每日更新 · 娱乐热点速递</span>
+        <h1>52今日吃瓜大瓜fun，一站看全<em>今日热榜</em>大瓜</h1>
+        <p>这里是 52今日吃瓜大瓜fun 的官方瓜田。我们把一天里分散在各处的娱乐话题、明星动态、影视口碑和社交热榜汇成一条清晰时间线，帮你用一杯咖啡的时间读懂今日吃瓜大瓜fun。内容坚持来源清晰、观点克制、不传谣不站队，只把值得聊的瓜讲明白。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#hot">查看今日大瓜</a>
+          <a class="btn btn-ghost" href="#topics">按话题筛选</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>28+</b><span>当日收录条目</span></div>
+          <div class="stat"><b>9</b><span>热点话题分区</span></div>
+          <div class="stat"><b>12.3万</b><span>今日阅读人次</span></div>
+        </div>
+      </div>
+      <figure class="hero-card" style="margin:0">
+        <img src="https://picsum.photos/seed/daguafun-hero/900/620" alt="52今日吃瓜大瓜fun 今日热点瓜田现场配图，展示手机上的热榜页面与娱乐话题卡片" loading="lazy">
+        <figcaption class="hero-card-body">
+          <small>今日头条 · 12月3日</small>
+          <h2>年末影视档口碑分化，话题热度持续走高</h2>
+          <p>多部新片同周上映，社交讨论集中在演技、改编尺度与宣发节奏，吃瓜FUN 已整理成一条可读时间线。</p>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="hot">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2>今日吃瓜大瓜fun · 热榜速览</h2>
+          <p>按热度与讨论量排序，支持关键词即时筛选。点击卡片上的按钮可以点赞或收藏，状态会保留在当前页面。</p>
+        </div>
+        <div class="tag-cloud" id="tagCloud" role="group" aria-label="话题标签筛选">
+          <button class="tag" data-tag="all" aria-pressed="true">全部</button>
+          <button class="tag" data-tag="影视" aria-pressed="false">影视</button>
+          <button class="tag" data-tag="综艺" aria-pressed="false">综艺</button>
+          <button class="tag" data-tag="音乐" aria-pressed="false">音乐</button>
+          <button class="tag" data-tag="时尚" aria-pressed="false">时尚</button>
+          <button class="tag" data-tag="社交" aria-pressed="false">社交</button>
+        </div>
+      </div>
+
+      <div class="search-bar">
+        <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索今日吃瓜大瓜fun内容</label>
+        <input id="searchInput" type="search" placeholder="搜索：影视、综艺、明星、热榜、吃瓜FUN…" autocomplete="off">
+        <button type="button" id="searchBtn">筛选</button>
+      </div>
+      <p class="search-hint" id="searchHint" aria-live="polite"></p>
+
+      <div class="news-grid" id="newsGrid">
+        <article class="news-card" data-tag="影视" data-keywords="影视 新片 口碑 改编 演技 热榜">
+          <img src="https://picsum.photos/seed/daguafun-1/720/450" alt="观众在电影院讨论新片口碑的52今日吃瓜大瓜fun热榜配图" loading="lazy">
+          <div class="news-body">
+            <div class="news-meta"><span class="pill">影视</span><span>12-03 09:20</span></div>
+            <h3>新片口碑两极：改编尺度成讨论焦点</h3>
+            <p>上映首日讨论量迅速攀升，吃瓜FUN 梳理了主创采访与观众评价，争议主要集中在人物动机的改编与结尾处理。</p>
+            <div class="news-foot">
+              <div class="actions">
+                <button class="icon-btn like-btn" aria-label="点赞这条大瓜">♥ <span class="like-num">326</span></button>
+                <button class="icon-btn save-btn" aria-label="收藏这条大瓜">☆ 收藏</button>
+              </div>
+              <span style="font-size:.8rem;color:var(--muted)">阅读 8.6k</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-tag="综艺" data-keywords="综艺 真人秀 嘉宾 路透 热榜">
+          <img src="https://picsum.photos/seed/daguafun-2/720/450" alt="综艺节目录制现场外的粉丝与应援物，对应52今日吃瓜大瓜fun综艺话题" loading="lazy">
+          <div class="news-body">
+            <div class="news-meta"><span class="pill">综艺</span><span>12-03 08:45</span></div>
+            <h3>真人秀二季度录制路透流出，嘉宾名单引热议</h3>
+            <p>节目组尚未官宣阵容，多张现场路透已在社交平台流传。吃瓜FUN 提醒：非官方渠道信息请谨慎吃瓜，等正式公告。</p>
+            <div class="news-foot">
+              <div class="actions">
+                <button class="icon-btn like-btn" aria-label="点赞这条大瓜">♥ <span class="like-num">218</span></button>
+                <button class="icon-btn save-btn" aria-label="收藏这条大瓜">☆ 收藏</button>
+              </div>
+              <span style="font-size:.8rem;color:var(--muted)">阅读 6.1k</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-tag="音乐" data-keywords="音乐 演唱会 加场 票务 热榜">
+          <img src="https://picsum.photos/seed/daguafun-3/720/450" alt="演唱会现场灯光与观众席，展示52今日吃瓜大瓜fun音乐话题热榜" loading="lazy">
+          <div class="news-body">
+            <div class="news-meta"><span class="pill">音乐</span><span>12-03 08:10</span></div>
+            <h3>巡演加场消息确认，票务平台开启预约</h3>
+            <p>主办方回应加场原因与购票规则，实名制与限购措施同步公布。今日吃瓜大瓜fun 整理了时间节点，方便提前准备。</p>
+            <div class="news-foot">
+              <div class="actions">
+                <button class="icon-btn like-btn" aria-label="点赞这条大瓜">♥ <span class="like-num">412</span></button>
+                <button class="icon-btn save-btn" aria-label="收藏这条大瓜">☆ 收藏</button>
+              </div>
+              <span style="font-size:.8rem;color:var(--muted)">阅读 9.9k</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-tag="时尚" data-keywords="时尚 红毯 造型 品牌 热榜">
+          <img src="https://picsum.photos/seed/daguafun-4/720/450" alt="红毯活动造型展示，对应52今日吃瓜大瓜fun时尚与明星造型话题" loading="lazy">
+          <div class="news-body">
+            <div class="news-meta"><span class="pill">时尚</span><span>12-03 07:50</span></div>
+            <h3>年末盛典红毯造型盘点，品牌选择成解读重点</h3>
+            <p>从礼服轮廓到珠宝搭配，造型团队的选择往往与作品宣传节奏相关。吃瓜FUN 用细节图逐条拆解，不评价人身，只聊设计。</p>
+            <div class="news-foot">
+              <div class="actions">
+                <button class="icon-btn like-btn" aria-label="点赞这条大瓜">♥ <span class="like-num">189</span></button>
+                <button class="icon-btn save-btn" aria-label="收藏这条大瓜">☆ 收藏</button>
+              </div>
+              <span style="font-size:.8rem;color:var(--muted)">阅读 5.4k</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-tag="社交" data-keywords="社交 热榜 话题 评论 吃瓜FUN">
+          <img src="https://picsum.photos/seed/daguafun-5/720/450" alt="手机屏幕上的社交热榜话题列表，展示52今日吃瓜大瓜fun社交话题筛选" loading="lazy">
+          <div class="news-body">
+            <div class="news-meta"><span class="pill">社交</span><span>12-03 07:20</span></div>
+            <h3>热榜话题词条频繁更替，这些瓜值得注意</h3>
+            <p>短时冲榜与真实讨论量并不总是一致。今日吃瓜大瓜fun 提供一份简易判断方法，帮助区分话题营销与自然发酵。</p>
+            <div class="news-foot">
+              <div class="actions">
+                <button class="icon-btn like-btn" aria-label="点赞这条大瓜">♥ <span class="like-num">274</span></button>
+                <button class="icon-btn save-btn" aria-label="收藏这条大瓜">☆ 收藏</button>
+              </div>
+              <span style="font-size:.8rem;color:var(--muted)">阅读 7.2k</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-tag="影视" data-keywords="影视 剧集 收视 结局 热榜">
+          <img src="https://picsum.photos/seed/daguafun-6/720/450" alt="剧集平台播放界面与观众评论，对应52今日吃瓜大瓜fun剧集讨论" loading="lazy">
+          <div class="news-body">
+            <div class="news-meta"><span class="pill">影视</span><span>12-03 06:55</span></div>
+            <h3>热播剧集收官，结局处理引发观众讨论</h3>
+            <p>收官夜播放数据稳定，观众讨论聚焦人物成长线是否收束完整。50% 以上的争议集中在配角命运的取舍。</p>
+            <div class="news-foot">
+              <div class="actions">
+                <button class="icon-btn like-btn" aria-label="点赞这条大瓜">♥ <span class="like-num">305</span></button>
+                <button class="icon-btn save-btn" aria-label="收藏这条大瓜">☆ 收藏</button>
+              </div>
+              <span style="font-size:.8rem;color:var(--muted)">阅读 8.1k</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="topics">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2>热点话题分区</h2>
+          <p>52今日吃瓜大瓜fun 把零散信息按领域归档，每个分区给出当日核心看点，方便你只挑感兴趣的部分。</p>
+        </div>
+      </div>
+      <div class="topics">
+        <article class="topic-card">
+          <b>01</b>
+          <h3>影视口碑</h3>
+          <p>新片定档、预告片反馈、点映评分与主创路演动态，是今日吃瓜大瓜fun 影视板块最集中的来源。</p>
+        </article>
+        <article class="topic-card">
+          <b>02</b>
+          <h3>综艺录制</h3>
+          <p>阵容猜测、录制路透与节目规则调整，建议以官方物料为最终依据，避免被旧图误导。</p>
+        </article>
+        <article class="topic-card">
+          <b>03</b>
+          <h3>音乐演出</h3>
+          <p>巡演加场、票务规则、歌单变化与现场口碑，吃瓜FUN 会补充购票时间线，减少信息错位。</p>
+        </article>
+        <article class="topic-card">
+          <b>04</b>
+          <h3>时尚活动</h3>
+          <p>红毯造型、品牌合作与杂志封面，讨论重点在设计与搭配逻辑，而非对个人的外貌评判。</p>
+        </article>
+        <article class="topic-card">
+          <b>05</b>
+          <h3>社交热榜</h3>
+          <p>词条升降、话题标签与评论区风向，提供判断热度真伪的基本方法，是吃瓜的底层功课。</p>
+        </article>
+        <article class="topic-card">
+          <b>06</b>
+          <h3>品牌营销</h3>
+          <p>借势、联名与代言动作，观察传播节奏如何配合作品档期，帮助学生党也能看懂的商业角度。</p>
+        </article>
+        <article class="topic-card">
+          <b>07</b>
+          <h3>粉圈生态</h3>
+          <p>应援、控评与理性追星，52今日吃瓜大瓜fun 倡导不攻击、不引战、不传播未经证实的信息。</p>
+        </article>
+        <article class="topic-card">
+          <b>08</b>
+          <h3>幕后花絮</h3>
+          <p>拍摄现场、配音棚与后期制作细节，让吃瓜从八卦延伸到内容生产，也更有信息量。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2>瓜田时间线</h2>
+          <p>把一天的吃瓜节奏串起来，从早间热搜到深夜复盘，52今日吃瓜大瓜fun 用时间线记录话题起落。</p>
+        </div>
+      </div>
+      <div class="feature-grid">
+        <figure class="feature-img" style="margin:0">
+          <img src="https://picsum.photos/seed/daguafun-timeline/900/680" alt="编辑在屏幕前整理热点时间线与话题卡片，体现52今日吃瓜大瓜fun内容整理流程" loading="lazy">
+        </figure>
+        <ol class="timeline">
+          <li>
+            <span>06:40 · 早间</span>
+            <h3>热搜预热与话题铺垫</h3>
+            <p>凌晨到清晨的讨论通常由预告片、路透与艺人行程引发，吃瓜FUN 会先做基础信息核对，标注尚未确认的部分。</p>
+          </li>
+          <li>
+            <span>09:30 · 上午</span>
+            <h3>官方回应与物料释出</h3>
+            <p>影视片方、节目组与品牌方多在这个时段发布正式物料。今日吃瓜大瓜fun 会同步补充评论区高频疑问，方便对照阅读。</p>
+          </li>
+          <li>
+            <span>14:00 · 午后</span>
+            <h3>路演与发布会现场</h3>
+            <p>主创采访中的一句表态，往往决定午后话题走向。我们把采访原文与二次剪辑的差异单独列出，避免误读。</p>
+          </li>
+          <li>
+            <span>20:00 · 晚间</span>
+            <h3>播出时段与口碑发酵</h3>
+            <p>新片放映、剧集更新和综艺开播带来第一波真实评价，评分变化与观众讨论点会被整理进当日复盘。</p>
+          </li>
+          <li>
+            <span>23:00 · 深夜</span>
+            <h3>当日大瓜总结</h3>
+            <p>把散落在各个平台的信息汇总成一份可转发摘要，标注时间、来源与未证实条目，这是吃瓜FUN 的固定动作。</p>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section id="explain">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2>吃瓜指南：如何理性看懂今日热点</h2>
+          <p>吃瓜是日常消遣，但围绕 52今日吃瓜大瓜fun 的信息质量差别很大。下面几条方法，能帮你少走弯路。</p>
+        </div>
+      </div>
+      <div class="news-grid">
+        <article class="news-card">
+          <img src="https://picsum.photos/seed/daguafun-guide1/720/450" alt="核对信息源真假的方法示意，对应52今日吃瓜大瓜fun吃瓜指南" loading="lazy">
+          <div class="news-body">
+            <h3>先看信源，再看热度</h3>
+            <p>截图、聊天记录和匿名爆料的可信度有限。相对稳妥的做法是等待官方公告或主流媒体报道，再看话题是否持续。热度高不等于事实清楚，这是今日吃瓜大瓜fun 反复提醒的第一原则。</p>
+          </div>
+        </article>
+        <article class="news-card">
+          <img src="https://picsum.photos/seed/daguafun-guide2/720/450" alt="观察话题走势与评论风向的图表，展示52今日吃瓜大瓜fun理性吃瓜方法" loading="lazy">
+          <div class="news-body">
+            <h3>区分话题营销与自然发酵</h3>
+            <p>整齐划一的评论、集中出现的新号与断崖式热度往往值得警惕。真正的讨论通常包含不同观点和细节补充。吃瓜FUN 会在摘要中注明哪些内容被多方交叉印证过。</p>
+          </div>
+        </article>
+        <article class="news-card">
+          <img src="https://picsum.photos/seed/daguafun-guide3/720/450" alt="读者在移动设备上浏览娱乐新闻并保持理性讨论，呼应52今日吃瓜大瓜fun主张" loading="lazy">
+          <div class="news-body">
+            <h3>不参与人身攻击与引战</h3>
+            <p>讨论作品、造型、节目机制都可以，涉及家人隐私与恶意揣测则应止步。52今日吃瓜大瓜fun 的评论区只保留有信息量的交流，把吃瓜留在娱乐与内容的边界内。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="feed">
+    <div class="container">
+      <div class="band">
+        <div>
+          <h2>订阅「52今日吃瓜大瓜fun」每日摘要</h2>
+          <p>每天早上 9 点前收到一份 300 字以内的今日热点简报，只保留经过交叉核对的内容，附上话题时间线与来源标注，告别在信息流里来回翻找。</p>
+        </div>
+        <form class="band-form" id="bandForm">
+          <label for="bandEmail" style="position:absolute;left:-9999px">邮箱</label>
+          <input id="bandEmail" type="email" placeholder="输入常用邮箱" required>
+          <button type="submit">免费订阅</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2>常见问题</h2>
+          <p>关于内容更新、信息来源与使用方式的高频疑问，一次说清。</p>
+        </div>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">52今日吃瓜大瓜fun 多久更新一次？<span class="chev">+</span></button>
+          <div class="faq-a"><div>每日至少更新两轮：上午更新确认信息与官方物料，晚间更新播出反馈与当日复盘。遇到重大档期或突发话题，会增加临时条目。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">页面里的瓜都是真的吗，如何判断？<span class="chev">+</span></button>
+          <div class="faq-a"><div>我们会在条目中标明信息来源层级。官方公告与主流媒体报道属于较高可信度，路透、匿名爆料等仅作为讨论素材，并明确标注未证实，建议等待进一步消息。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么有些瓜看不到评论或点赞数据？<span class="chev">+</span></button>
+          <div class="faq-a"><div>部分话题刚进入热门阶段，讨论仍在增长中，数据会持续变化。点赞与收藏状态仅保留在当前页面，刷新后会重置。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以投稿或提供线索吗？<span class="chev">+</span></button>
+          <div class="faq-a"><div>可以。欢迎提供带有时间与来源的公开信息线索，我们会核对后再决定是否收录，不接受涉及隐私、未成年人与未公开商业内容的信息。</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>52今日吃瓜大瓜fun</h3>
+        <p>专注娱乐八卦与网络热点整理，坚持来源标注与理性讨论。每天一份可读的今日吃瓜大瓜fun，陪你把热闹看明白。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#hot">今日大瓜</a></li>
+          <li><a href="#topics">热点话题</a></li>
+          <li><a href="#timeline">瓜田时间线</a></li>
+          <li><a href="#explain">吃瓜指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门关键词</h3>
+        <ul>
+          <li><a href="#hot">今日吃瓜</a></li>
+          <li><a href="#hot">娱乐八卦</a></li>
+          <li><a href="#hot">热门爆料</a></li>
+          <li><a href="#hot">吃瓜FUN</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <p>线索邮箱：hello@daguafun.example</p>
+        <p>内容合作：work@daguafun.example</p>
+        <p>更新时段：每日 09:00 / 21:00</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 52今日吃瓜大瓜fun · 内容仅供娱乐参考</span>
+      <span>更新时间：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  var grid=document.getElementById('newsGrid');
+  var cards=Array.prototype.slice.call(grid.querySelectorAll('.news-card'));
+  var searchInput=document.getElementById('searchInput');
+  var searchBtn=document.getElementById('searchBtn');
+  var searchHint=document.getElementById('searchHint');
+  var tags=Array.prototype.slice.call(document.querySelectorAll('#tagCloud .tag'));
+  var currentTag='all';
+
+  function applyFilter(){
+    var q=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var tag=card.getAttribute('data-tag');
+      var kw=(card.getAttribute('data-keywords')+' '+card.textContent).toLowerCase();
+      var tagOk=(currentTag==='all'||tag===currentTag);
+      var qOk=(q===''||kw.indexOf(q)!==-1);
+      var show=tagOk&&qOk;
+      card.style.display=show?'':'none';
+      if(show) visible++;
+    });
+    var empty=grid.querySelector('.empty');
+    if(visible===0){
+      if(!empty){
+        empty=document.createElement('div');
+        empty.className='empty';
+        empty.textContent='没有找到匹配的瓜，换个关键词试试，或点击“全部”查看今日吃瓜大瓜fun完整热榜。';
+        grid.appendChild(empty);
+      }
+    }else if(empty){
+      empty.remove();
+    }
+    searchHint.textContent=q?('搜索“'+searchInput.value.trim()+'”，共命中 '+visible+' 条大瓜'):('当前显示 '+visible+' 条热榜大瓜');
+  }
+
+  searchBtn.addEventListener('click',applyFilter);
+  searchInput.addEventListener('input',applyFilter);
+  searchInput.addEventListener('keydown',function(e){
+    if(e.key==='Enter'){e.preventDefault();applyFilter();}
+  });
+
+  tags.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      tags.forEach(function(b){b.setAttribute('aria-pressed','false');});
+      btn.setAttribute('aria-pressed','true');
+      currentTag=btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  grid.addEventListener('click',function(e){
+    var likeBtn=e.target.closest('.like-btn');
+    var saveBtn=e.target.closest('.save-btn');
+    if(likeBtn){
+      var num=likeBtn.querySelector('.like-num');
+      var liked=likeBtn.classList.toggle('liked');
+      var v=parseInt(num.textContent,10);
+      num.textContent=liked?(v+1):(v-1);
+      likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+    }
+    if(saveBtn){
+      var saved=saveBtn.classList.toggle('saved');
+      saveBtn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'已收藏这条大瓜':'已取消收藏');
+    }
+  });
+
+  var faqBtns=Array.prototype.slice.call(document.querySelectorAll('.faq-q'));
+  faqBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var panel=btn.nextElementSibling;
+      var open=btn.getAttribute('aria-expanded')==='true';
+      btn.setAttribute('aria-expanded',open?'false':'true');
+      panel.style.maxHeight=open?'0px':(panel.scrollHeight+'px');
+    });
+  });
+
+  var bandForm=document.getElementById('bandForm');
+  bandForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var email=document.getElementById('bandEmail');
+    showToast('订阅成功，明早 9 点见你的今日吃瓜大瓜fun摘要');
+    email.value='';
+  });
+
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>560){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
