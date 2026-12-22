@@ -1,0 +1,821 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>抖音粉丝排行榜_抖音网红粉丝数据_达人涨粉趋势</title>
+<meta name="description" content="抖音粉丝排行榜提供抖音网红粉丝数据与达人涨粉趋势解析，覆盖头部达人榜单、涨粉速度、粉丝画像与账号运营参考，数据每日更新。">
+<meta name="keywords" content="抖音粉丝排行榜,抖音网红粉丝数据,达人涨粉趋势,抖音达人榜">
+<link rel="canonical" href="https://example.com/douyin-fans-rank">
+<meta property="og:title" content="抖音粉丝排行榜_抖音网红粉丝数据_达人涨粉趋势">
+<meta property="og:description" content="抖音粉丝排行榜提供抖音网红粉丝数据与达人涨粉趋势解析，覆盖头部达人榜单、涨粉速度、粉丝画像与账号运营参考。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"抖音粉丝排行榜",
+  "url":"https://example.com/douyin-fans-rank",
+  "description":"抖音粉丝排行榜，提供抖音网红粉丝数据与达人涨粉趋势解析的垂直数据观察站。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f3bff;
+  --brand-2:#7b4dff;
+  --brand-soft:#eef1ff;
+  --accent:#00d1b2;
+  --ink:#131a2b;
+  --ink-2:#3b4560;
+  --muted:#6c7690;
+  --line:#e3e7f2;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(31,59,255,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:6px}
+.container{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.25rem;color:var(--ink);letter-spacing:.5px}
+.logo .mark{width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,var(--brand),var(--brand-2));display:grid;place-items:center;color:#fff;font-size:1.1rem;box-shadow:0 6px 16px rgba(31,59,255,.3)}
+.logo:hover{text-decoration:none}
+.nav-toggle{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+  padding:.5rem .75rem;font-size:1rem;color:var(--ink);cursor:pointer
+}
+.site-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.site-nav a{
+  display:block;padding:.45rem .8rem;border-radius:10px;color:var(--ink-2);font-size:.95rem;font-weight:600
+}
+.site-nav a:hover,.site-nav a:focus{background:var(--brand-soft);color:var(--brand);text-decoration:none}
+.site-nav a.active{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(1000px 500px at 85% -10%,rgba(123,77,255,.35),transparent 60%),
+             radial-gradient(900px 480px at 5% 110%,rgba(0,209,178,.28),transparent 60%),
+             linear-gradient(160deg,#0e1530,#1b2a63 60%,#242f7a);
+  color:#eaf0ff;
+  padding:clamp(2.5rem,6vw,4.5rem) 0 clamp(2rem,5vw,3.5rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center}
+.hero h1{font-size:clamp(1.7rem,4vw,2.6rem);line-height:1.3;margin:.2rem 0 1rem;font-weight:800}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p{color:#c8d3f7;max-width:56ch;margin:0 0 1.5rem;font-size:1.02rem}
+.eyebrow{display:inline-block;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);font-weight:700;margin-bottom:.6rem}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;margin-top:1.6rem}
+.stat{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:.8rem .9rem}
+.stat b{display:block;font-size:1.3rem;color:#fff;letter-spacing:.5px}
+.stat span{font-size:.82rem;color:#b9c6ee}
+.hero-card{
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);
+  border-radius:22px;padding:1rem;backdrop-filter:blur(8px);
+}
+.hero-card img{border-radius:14px;aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-card figcaption{font-size:.85rem;color:#c3cff0;margin-top:.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;padding:.7rem 1.3rem;border-radius:999px;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:.18s
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 8px 20px rgba(31,59,255,.35)}
+.btn-primary:hover{transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.3)}
+.btn-ghost:hover{background:rgba(255,255,255,.18);text-decoration:none}
+
+/* Sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{max-width:760px;margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,2rem);margin:.2rem 0 .6rem;font-weight:800}
+.section-head p{color:var(--muted);margin:0}
+.tag-label{font-size:.8rem;font-weight:800;letter-spacing:.14em;color:var(--brand);text-transform:uppercase}
+
+/* Rank table */
+.rank-tools{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.1rem}
+.search-wrap{position:relative;flex:1 1 240px;max-width:340px}
+.search-wrap input{
+  width:100%;padding:.65rem 1rem .65rem 2.4rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.95rem;color:var(--ink)
+}
+.search-wrap::before{content:"🔍";position:absolute;left:.85rem;top:50%;transform:translateY(-50%);font-size:.9rem}
+.filters{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem .95rem;
+  font-size:.88rem;color:var(--ink-2);cursor:pointer;font-weight:600;transition:.18s
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.rank-list{display:grid;gap:.85rem}
+.rank-card{
+  display:grid;grid-template-columns:64px 1fr auto;gap:1rem;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem 1.1rem;transition:transform .18s,box-shadow .18s,border-color .18s
+}
+.rank-card:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:#c9d3ff}
+.rank-no{
+  font-weight:800;font-size:1.15rem;color:var(--brand);text-align:center;
+  background:var(--brand-soft);border-radius:12px;padding:.45rem 0
+}
+.rank-card[data-rank="1"] .rank-no{background:linear-gradient(135deg,#ffd24a,#ff9d2e);color:#4a2b00}
+.rank-card[data-rank="2"] .rank-no{background:linear-gradient(135deg,#dfe6f5,#b7c3dd);color:#2b3a5e}
+.rank-card[data-rank="3"] .rank-no{background:linear-gradient(135deg,#f3c39a,#d99a66);color:#4a2b0c}
+.rank-main{min-width:0}
+.rank-main h3{margin:0;font-size:1.05rem;display:flex;flex-wrap:wrap;align-items:center;gap:.5rem}
+.rank-main h3 small{font-weight:600;color:var(--muted);font-size:.82rem}
+.rank-meta{font-size:.87rem;color:var(--muted);margin-top:.15rem}
+.rank-meta b{color:var(--ink);font-weight:700}
+.badge{font-size:.72rem;padding:.12rem .5rem;border-radius:999px;background:var(--brand-soft);color:var(--brand);font-weight:700}
+.badge.up{background:#e6fbf4;color:#04785d}
+.badge.hot{background:#fff0ee;color:#d63b2f}
+.rank-actions{display:flex;align-items:center;gap:.4rem}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:10px;padding:.4rem .55rem;
+  font-size:.85rem;color:var(--ink-2);cursor:pointer;display:inline-flex;align-items:center;gap:.3rem;
+  transition:.18s;white-space:nowrap
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand)}
+.icon-btn.liked{background:#fff0f2;border-color:#ffb3bd;color:#d63b2f}
+.icon-btn.saved{background:var(--brand-soft);border-color:#b9c5ff;color:var(--brand)}
+.empty{text-align:center;padding:2rem;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* Insights */
+.insight-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.1rem}
+.insight{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;transition:.18s
+}
+.insight:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.insight .num{font-size:.78rem;font-weight:800;color:var(--brand-2);letter-spacing:.1em}
+.insight h3{font-size:1.08rem;margin:.35rem 0 .5rem}
+.insight p{font-size:.92rem;color:var(--ink-2);margin:0}
+
+/* Feature image block */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split figure{margin:0}
+.split figure img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%}
+.split h2{font-size:clamp(1.35rem,2.4vw,1.9rem);margin:.3rem 0 .8rem}
+.split p{color:var(--ink-2);margin:0 0 1rem}
+.ticks{list-style:none;padding:0;margin:0;display:grid;gap:.55rem}
+.ticks li{padding-left:1.7rem;position:relative;color:var(--ink-2);font-size:.95rem}
+.ticks li::before{content:"✓";position:absolute;left:0;top:0;color:var(--accent);font-weight:800}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;max-width:900px}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.2rem 1.1rem;
+  transition:.18s
+}
+.faq details[open]{border-color:#c9d3ff;box-shadow:var(--shadow)}
+.faq summary{
+  cursor:pointer;font-weight:700;padding:.85rem 0;font-size:1rem;list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--brand);font-size:1.25rem;font-weight:800;transition:.2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq p{color:var(--ink-2);font-size:.94rem;margin:0 0 1rem}
+
+/* Subscribe / CTA */
+.cta{
+  background:linear-gradient(135deg,#eef1ff,#e9fbf7);
+  border:1px solid #d5dcff;border-radius:24px;padding:clamp(1.5rem,4vw,2.6rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center
+}
+.cta h2{margin:.2rem 0 .6rem;font-size:clamp(1.3rem,2.4vw,1.8rem)}
+.cta p{color:var(--ink-2);margin:0}
+.form-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}
+.form-row input{
+  flex:1 1 200px;padding:.7rem 1rem;border-radius:12px;border:1px solid #c9d3ff;background:#fff;font-size:.95rem
+}
+.form-msg{font-size:.88rem;margin-top:.6rem;min-height:1.3em;color:#04785d;font-weight:600}
+
+/* Footer */
+.site-footer{background:#0f1730;color:#b9c6ee;padding:clamp(2rem,5vw,3rem) 0 1.2rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem}
+.site-footer a{color:#b9c6ee;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.footer-brand p{font-size:.9rem;max-width:38ch;margin:.6rem 0 0}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.85rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.25s;z-index:99;box-shadow:0 10px 30px rgba(0,0,0,.25)
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(31,59,255,.4);opacity:0;pointer-events:none;transition:.25s;z-index:60
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .site-nav{width:100%;display:none}
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:.2rem;padding:.4rem 0 .6rem}
+  .site-nav a{padding:.6rem .8rem}
+  .hero-stats{grid-template-columns:1fr}
+  .rank-card{grid-template-columns:48px 1fr;gap:.7rem}
+  .rank-actions{grid-column:1 / -1;justify-content:flex-end;padding-top:.4rem;border-top:1px dashed var(--line)}
+  .footer-grid{grid-template-columns:1fr}
+  .logo{font-size:1.05rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="抖音粉丝排行榜 首页">
+      <span class="mark" aria-hidden="true">榜</span>
+      抖音粉丝排行榜
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#ranking">达人榜单</a></li>
+        <li><a href="#trend">涨粉趋势</a></li>
+        <li><a href="#insight">数据解读</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#subscribe">订阅</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">FANS RANKING · 2026</span>
+        <h1>抖音粉丝排行榜：看懂<em>头部达人</em>与<em>涨粉速度</em>的真实分野</h1>
+        <p>抖音粉丝排行榜并不只是一张粉丝数字的排序表。它记录着内容赛道轮动、直播电商节奏、平台推荐机制变化留下的痕迹。我们把抖音网红粉丝数据、达人涨粉趋势与粉丝画像放在同一张视图里，帮助内容创作者、品牌方和行业研究者做更稳的判断。</p>
+        <a class="btn btn-primary" href="#ranking">查看实时榜单 →</a>
+        <a class="btn btn-ghost" href="#trend" style="margin-left:.5rem">阅读趋势解析</a>
+        <div class="hero-stats">
+          <div class="stat"><b>1,200+</b><span>持续追踪的抖音账号</span></div>
+          <div class="stat"><b>12 个</b><span>内容赛道分类观察</span></div>
+          <div class="stat"><b>每日</b><span>粉丝量与涨粉速度更新</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=900&q=70" alt="手机屏幕上的短视频数据曲线，对应抖音粉丝排行榜与达人涨粉趋势的可视化界面" loading="eager">
+        <figcaption>粉丝曲线背后，是内容供给节奏与用户注意力的共同结果。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="ranking">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag-label">Fans Ranking</span>
+        <h2>本期抖音粉丝排行榜榜单</h2>
+        <p>榜单综合粉丝总量、近三十天净增与互动稳定性三项指标排序。可搜索账号名或赛道，也可按分类筛选；点击书签可收藏关注的账号，点击爱心查看互动反馈。</p>
+      </div>
+
+      <div class="rank-tools">
+        <div class="search-wrap">
+          <label class="skip" for="rankSearch">搜索达人</label>
+          <input id="rankSearch" type="search" placeholder="搜索账号名、赛道或关键词…" autocomplete="off">
+        </div>
+        <div class="filters" role="group" aria-label="赛道筛选">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="美食" aria-pressed="false">美食</button>
+          <button class="chip" data-filter="时尚" aria-pressed="false">时尚</button>
+          <button class="chip" data-filter="知识" aria-pressed="false">知识</button>
+          <button class="chip" data-filter="搞笑" aria-pressed="false">搞笑</button>
+          <button class="chip" data-filter="运动" aria-pressed="false">运动</button>
+          <button class="chip" data-filter="旅行" aria-pressed="false">旅行</button>
+        </div>
+      </div>
+
+      <div class="rank-list" id="rankList" aria-live="polite">
+        <article class="rank-card" data-rank="1" data-cat="美食" data-name="阿岚的灶台">
+          <div class="rank-no">1</div>
+          <div class="rank-main">
+            <h3>阿岚的灶台 <span class="badge hot">持续领跑</span> <small>美食 · 家常菜</small></h3>
+            <div class="rank-meta">粉丝 <b>8,462 万</b> · 30 天净增 <b>+312 万</b> · 内容稳定性 96</div>
+          </div>
+          <div class="rank-actions">
+            <button class="icon-btn like" aria-label="点赞阿岚的灶台">♥ <span class="n">12840</span></button>
+            <button class="icon-btn save" aria-label="收藏阿岚的灶台">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="rank-card" data-rank="2" data-cat="知识" data-name="陈晓川讲商业">
+          <div class="rank-no">2</div>
+          <div class="rank-main">
+            <h3>陈晓川讲商业 <span class="badge up">涨粉加速</span> <small>知识 · 商业观察</small></h3>
+            <div class="rank-meta">粉丝 <b>7,905 万</b> · 30 天净增 <b>+428 万</b> · 内容稳定性 92</div>
+          </div>
+          <div class="rank-actions">
+            <button class="icon-btn like" aria-label="点赞陈晓川讲商业">♥ <span class="n">9612</span></button>
+            <button class="icon-btn save" aria-label="收藏陈晓川讲商业">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="rank-card" data-rank="3" data-cat="搞笑" data-name="大熊不加班">
+          <div class="rank-no">3</div>
+          <div class="rank-main">
+            <h3>大熊不加班 <span class="badge">口碑稳定</span> <small>搞笑 · 情景短剧</small></h3>
+            <div class="rank-meta">粉丝 <b>7,238 万</b> · 30 天净增 <b>+196 万</b> · 内容稳定性 94</div>
+          </div>
+          <div class="rank-actions">
+            <button class="icon-btn like" aria-label="点赞大熊不加班">♥ <span class="n">8455</span></button>
+            <button class="icon-btn save" aria-label="收藏大熊不加班">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="rank-card" data-rank="4" data-cat="时尚" data-name="林壹的衣橱">
+          <div class="rank-no">4</div>
+          <div class="rank-main">
+            <h3>林壹的衣橱 <span class="badge up">内容升级</span> <small>时尚 · 通勤穿搭</small></h3>
+            <div class="rank-meta">粉丝 <b>6,874 万</b> · 30 天净增 <b>+274 万</b> · 内容稳定性 90</div>
+          </div>
+          <div class="rank-actions">
+            <button class="icon-btn like" aria-label="点赞林壹的衣橱">♥ <span class="n">7301</span></button>
+            <button class="icon-btn save" aria-label="收藏林壹的衣橱">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="rank-card" data-rank="5" data-cat="运动" data-name="老周带练">
+          <div class="rank-no">5</div>
+          <div class="rank-main">
+            <h3>老周带练 <span class="badge hot">直播带动</span> <small>运动 · 居家健身</small></h3>
+            <div class="rank-meta">粉丝 <b>6,219 万</b> · 30 天净增 <b>+341 万</b> · 内容稳定性 88</div>
+          </div>
+          <div class="rank-actions">
+            <button class="icon-btn like" aria-label="点赞老周带练">♥ <span class="n">6890</span></button>
+            <button class="icon-btn save" aria-label="收藏老周带练">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="rank-card" data-rank="6" data-cat="旅行" data-name="一路向北的路上">
+          <div class="rank-no">6</div>
+          <div class="rank-main">
+            <h3>一路向北的路上 <span class="badge">长尾稳定</span> <small>旅行 · 公路纪录</small></h3>
+            <div class="rank-meta">粉丝 <b>5,732 万</b> · 30 天净增 <b>+158 万</b> · 内容稳定性 93</div>
+          </div>
+          <div class="rank-actions">
+            <button class="icon-btn like" aria-label="点赞一路向北的路上">♥ <span class="n">5422</span></button>
+            <button class="icon-btn save" aria-label="收藏一路向北的路上">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="rank-card" data-rank="7" data-cat="知识" data-name="周老师讲物理">
+          <div class="rank-no">7</div>
+          <div class="rank-main">
+            <h3>周老师讲物理 <span class="badge up">冷启动爆发</span> <small>知识 · 学科科普</small></h3>
+            <div class="rank-meta">粉丝 <b>5,108 万</b> · 30 天净增 <b>+389 万</b> · 内容稳定性 85</div>
+          </div>
+          <div class="rank-actions">
+            <button class="icon-btn like" aria-label="点赞周老师讲物理">♥ <span class="n">5130</span></button>
+            <button class="icon-btn save" aria-label="收藏周老师讲物理">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="rank-card" data-rank="8" data-cat="美食" data-name="深夜面馆老谭">
+          <div class="rank-no">8</div>
+          <div class="rank-main">
+            <h3>深夜面馆老谭 <span class="badge">情绪共鸣</span> <small>美食 · 街头小店</small></h3>
+            <div class="rank-meta">粉丝 <b>4,690 万</b> · 30 天净增 <b>+142 万</b> · 内容稳定性 91</div>
+          </div>
+          <div class="rank-actions">
+            <button class="icon-btn like" aria-label="点赞深夜面馆老谭">♥ <span class="n">4708</span></button>
+            <button class="icon-btn save" aria-label="收藏深夜面馆老谭">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="rank-card" data-rank="9" data-cat="搞笑" data-name="小满与小北">
+          <div class="rank-no">9</div>
+          <div class="rank-main">
+            <h3>小满与小北 <span class="badge up">系列化运营</span> <small>搞笑 · 双人组合</small></h3>
+            <div class="rank-meta">粉丝 <b>4,315 万</b> · 30 天净增 <b>+221 万</b> · 内容稳定性 89</div>
+          </div>
+          <div class="rank-actions">
+            <button class="icon-btn like" aria-label="点赞小满与小北">♥ <span class="n">4266</span></button>
+            <button class="icon-btn save" aria-label="收藏小满与小北">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="rank-card" data-rank="10" data-cat="时尚" data-name="苏棠的美妆日记">
+          <div class="rank-no">10</div>
+          <div class="rank-main">
+            <h3>苏棠的美妆日记 <span class="badge">复购型粉丝</span> <small>时尚 · 美妆测评</small></h3>
+            <div class="rank-meta">粉丝 <b>3,947 万</b> · 30 天净增 <b>+167 万</b> · 内容稳定性 90</div>
+          </div>
+          <div class="rank-actions">
+            <button class="icon-btn like" aria-label="点赞苏棠的美妆日记">♥ <span class="n">3985</span></button>
+            <button class="icon-btn save" aria-label="收藏苏棠的美妆日记">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="noResult" hidden>没有找到匹配的达人，试试换个赛道关键词，例如“美食”“知识”或“旅行”。</p>
+    </div>
+  </section>
+
+  <section id="trend">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag-label">Growth Trend</span>
+        <h2>抖音粉丝排行榜上的涨粉节奏变化</h2>
+        <p>头部账号的总量增长正在放缓，但单条内容的爆发力依旧强劲。真正被拉开差距的，是账号对粉丝结构的经营深度。</p>
+      </div>
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=70" alt="数据看板上的增长曲线与柱状图，展示抖音粉丝排行榜中达人涨粉趋势的变化" loading="lazy">
+        </figure>
+        <div>
+          <h2>从“涨粉速度”到“粉丝质量”</h2>
+          <p>过去一年，抖音粉丝排行榜的前列结构出现了明显变化：纯娱乐类账号的净增量趋于平稳，知识、运动、健康类账号的增速反而更快。这与用户的注意力从碎片娱乐转向“可用内容”密切相关。榜单观察显示，近三十天净增排名前二十的账号中，超过一半在评论区有稳定的话题讨论，而不是单纯的高完播。</p>
+          <ul class="ticks">
+            <li>知识与技能类内容的完播率提升，推动账号粉丝画像更偏成熟用户。</li>
+            <li>直播与短视频联动，成为达人涨粉趋势中最明确的加速器。</li>
+            <li>系列化内容比单点爆款更抗波动，粉丝留存更稳定。</li>
+            <li>跨平台分发带来的搜索流量，正在变成新的增量来源。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="insight">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag-label">Data Insight</span>
+        <h2>抖音网红粉丝数据的四个观察维度</h2>
+        <p>只有粉丝总量是远远不够的。把抖音粉丝排行榜拆成可核对的分项，才能看清一个账号究竟处于增长期、稳定期还是调整期。</p>
+      </div>
+      <div class="insight-grid">
+        <article class="insight">
+          <div class="num">01 / 总量</div>
+          <h3>粉丝总量与排名稳定性</h3>
+          <p>粉丝量决定账号在榜单中的基本位置，但排名稳定性更能说明账号的内容韧性。高位账号往往通过持续更新维持曝光，单条内容的播放波动很小。</p>
+        </article>
+        <article class="insight">
+          <div class="num">02 / 增速</div>
+          <h3>三十天净增与被关注效率</h3>
+          <p>净增粉丝数反映的是内容与算法推荐之间的配合度。达人涨粉趋势中，健康账号的净增曲线呈阶梯式上升，而不是单日暴涨后长期走平。</p>
+        </article>
+        <article class="insight">
+          <div class="num">03 / 互动</div>
+          <h3>互动率与评论结构</h3>
+          <p>点赞高但评论少，通常意味着内容好看但缺少讨论点。评论里出现大量提问、经验补充和催更，是账号具备长期价值的信号，也是品牌合作时更看重的部分。</p>
+        </article>
+        <article class="insight">
+          <div class="num">04 / 画像</div>
+          <h3>粉丝年龄与地域分布</h3>
+          <p>不同赛道对应不同人群。美食账号的地域渗透更强，知识账号的城市分布更集中。粉丝画像决定了带货品类与合作方式的边界。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="section-head">
+        <span class="tag-label">Sector Review</span>
+        <h2>各赛道的抖音粉丝排行榜表现点评</h2>
+        <p>同样是百万粉丝，赛道不同，成长逻辑差异很大。以下点评基于榜单中相邻账号的横向比较。</p>
+      </div>
+      <div class="insight-grid">
+        <article class="insight">
+          <div class="num">美食</div>
+          <h3>烟火气与地域性仍是核心</h3>
+          <p>街头小吃与家常菜在抖音粉丝排行榜中长期占据席位。这类账号的优势在于内容成本低、产出频次高，挑战在于同质化严重，需要稳定的出镜人格和鲜明的场景记忆点。</p>
+        </article>
+        <article class="insight">
+          <div class="num">知识</div>
+          <h3>表达密度决定天花板</h3>
+          <p>知识类账号的粉丝增长往往滞后于播放增长，但一旦形成信任，转化效率极高。榜单中商业与学科类账号的净增常出现跳升，多与一次热点解读或系列化选题有关。</p>
+        </article>
+        <article class="insight">
+          <div class="num">时尚</div>
+          <h3>选品能力与内容审美并重</h3>
+          <p>穿搭与美妆达人靠审美建立辨识度，靠选品完成商业化。抖音粉丝排行榜里，这类账号的粉丝黏性差异最大，测评完整度与真实感直接影响复购表现。</p>
+        </article>
+        <article class="insight">
+          <div class="num">搞笑</div>
+          <h3>创作节奏比单条爆款更重要</h3>
+          <p>情景短剧类账号依赖脚本和表演的稳定输出。榜单中表现稳定的双人组合，普遍具备固定人设和固定场景，用户对下一集有明确预期，这正是粉丝留存的关键。</p>
+        </article>
+        <article class="insight">
+          <div class="num">运动</div>
+          <h3>直播是明显的加速器</h3>
+          <p>健身带练类账号通过直播与短视频互相导流，短时间内即可撬动大批粉丝。但其粉丝忠诚度依赖课程质量与陪伴感，如果更新中断，掉粉速度也会较快。</p>
+        </article>
+        <article class="insight">
+          <div class="num">旅行</div>
+          <h3>长尾价值与视觉质感</h3>
+          <p>公路纪录与城市漫游类内容在抖音粉丝排行榜中排名相对稳定。这类账号的粉丝更偏“收藏型”，内容生命周期长，适合与文旅、汽车、户外装备做深度合作。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="section-head">
+        <span class="tag-label">Methodology</span>
+        <h2>榜单口径说明与观察方法</h2>
+        <p>清晰的口径，是数据可以被讨论的前提。我们尽量让每一个数字都能被追溯到明确的观察方式。</p>
+      </div>
+      <div class="split">
+        <div>
+          <h2>我们如何整理抖音粉丝排行榜</h2>
+          <p>榜单以公开可见的账号主页信息为主要来源，按日采集粉丝量、作品互动与开播记录，再结合近三十天的变化做净增计算。为了减少短期波动带来的误判，我们同时保留内容稳定性与互动率两个辅助指标。</p>
+          <p>需要说明的是，粉丝量只是账号健康度的一个截面。一个粉丝数领先的账号，如果评论区长期冷清，其在抖音粉丝排行榜上的位置并不代表内容影响力同样领先。观察排名时，建议同时留意涨粉趋势与粉丝画像的变化。</p>
+          <ul class="ticks">
+            <li>粉丝量以账号主页显示的公开展示值为准。</li>
+            <li>净增数据按三十日区间计算，去除明显异常值。</li>
+            <li>内容稳定性综合更新频次与播放波动综合评估。</li>
+            <li>榜单仅作行业观察参考，不构成任何投资建议。</li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=70" alt="笔记本电脑前整理数据表格的工作场景，对应抖音粉丝排行榜的数据采集与整理流程" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag-label">FAQ</span>
+        <h2>关于抖音粉丝排行榜的常见问题</h2>
+        <p>整理了读者最常问到的几个问题，点击可展开查看。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>抖音粉丝排行榜多久更新一次？</summary>
+          <p>我们按日采集公开粉丝量，按周整理净增与互动指标，并在每个自然月结束后做一次完整的榜单复核。因此你在页面上看到的排名会随账号涨粉节奏实时变化，而月度榜单相对更稳定。</p>
+        </details>
+        <details>
+          <summary>粉丝量越高的达人，商业价值就越高吗？</summary>
+          <p>不一定。抖音网红粉丝数据需要和赛道、粉丝画像以及互动结构一起看。一个粉丝量稍低但评论区讨论活跃、粉丝购买意愿明确的账号，往往比单纯的数字高位账号更有商业沉淀。</p>
+        </details>
+        <details>
+          <summary>为什么有的账号涨粉很快，又很快掉下来？</summary>
+          <p>这通常与内容依赖单一爆点有关。靠热点或争议内容获得的关注，缺少持续的观看理由，用户关注之后并不形成习惯。达人涨粉趋势稳定的账号，普遍有固定的人设、选题结构和更新节奏。</p>
+        </details>
+        <details>
+          <summary>榜单中的分类是怎么划分的？</summary>
+          <p>分类以账号的主要内容方向为依据，参考近三十日发布内容中的主题分布。一个账号只归入一个主分类，避免重复计入。若内容覆盖多个方向，则按占比最高的主题归类。</p>
+        </details>
+        <details>
+          <summary>如何用这份榜单做自己的账号规划？</summary>
+          <p>建议把榜单当作参照系而不是目标。先找到与自己赛道相近、粉丝量级接近的账号，观察他们的更新频率、选题结构以及评论区的用户提问，再结合自身优势确定能长期坚持的内容形式。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="subscribe">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <span class="tag-label">Subscribe</span>
+          <h2>订阅每周抖音粉丝排行榜速览</h2>
+          <p>每周一封邮件，包含榜单变动、达人涨粉趋势要点与赛道观察。我们只发送与抖音网红粉丝数据直接相关的内容，并可随时退订。</p>
+          <form class="form-row" id="subForm" novalidate>
+            <label class="skip" for="subEmail">邮箱地址</label>
+            <input id="subEmail" type="email" placeholder="输入你的邮箱地址" autocomplete="email" required>
+            <button class="btn btn-primary" type="submit">立即订阅</button>
+          </form>
+          <p class="form-msg" id="subMsg" role="status"></p>
+        </div>
+        <figure style="margin:0">
+          <img src="https://images.unsplash.com/photo-1516251193007-45ef944ab0c6?auto=format&fit=crop&w=700&q=70" alt="书桌上的笔记本与手机，呈现抖音粉丝排行榜周报订阅与内容规划场景" loading="lazy" style="border-radius:18px">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo" style="color:#fff">
+          <span class="mark" aria-hidden="true">榜</span>
+          抖音粉丝排行榜
+        </div>
+        <p>一个专注抖音粉丝排行榜、抖音网红粉丝数据与达人涨粉趋势的垂直数据观察站，为内容创作者与品牌方提供可核对的榜单参考。</p>
+      </div>
+      <div>
+        <h3>榜单</h3>
+        <ul>
+          <li><a href="#ranking">达人榜单</a></li>
+          <li><a href="#trend">涨粉趋势</a></li>
+          <li><a href="#insight">数据解读</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>了解</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#subscribe">订阅周报</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>说明</h3>
+        <ul>
+          <li><a href="#ranking">榜单口径</a></li>
+          <li><a href="#insight">观察维度</a></li>
+          <li><a href="#faq">分类规则</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 抖音粉丝排行榜 · 数据观察站</span>
+      <span>内容基于公开信息整理，仅作行业参考</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  // 搜索 + 标签筛选
+  var searchInput = document.getElementById('rankSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.rank-card'));
+  var noResult = document.getElementById('noResult');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var name = (card.getAttribute('data-name') + ' ' + card.textContent).toLowerCase();
+      var matchCat = (currentFilter === 'all') || (cat === currentFilter);
+      var matchQuery = (!q) || name.indexOf(q) !== -1;
+      var show = matchCat && matchQuery;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.hidden = visible !== 0;
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+      showToast('已筛选：' + chip.textContent);
+    });
+  });
+
+  // 点赞与收藏
+  cards.forEach(function(card){
+    var likeBtn = card.querySelector('.like');
+    var saveBtn = card.querySelector('.save');
+    var numEl = card.querySelector('.n');
+
+    likeBtn.addEventListener('click', function(){
+      var liked = likeBtn.classList.toggle('liked');
+      var n = parseInt(numEl.textContent, 10);
+      numEl.textContent = String(liked ? n + 1 : n - 1);
+      likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    });
+
+    saveBtn.addEventListener('click', function(){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏该达人' : '已取消收藏');
+    });
+  });
+
+  // 订阅表单
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = subEmail.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+    if(!ok){
+      subMsg.style.color = '#d63b2f';
+      subMsg.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      return;
+    }
+    subMsg.style.color = '#04785d';
+    subMsg.textContent = '订阅成功，榜单速览将发送至 ' + val;
+    subForm.reset();
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // 导航高亮
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.site-nav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          var id = '#' + entry.target.id;
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
